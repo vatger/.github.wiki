@@ -1,0 +1,1 @@
+![](https://vatsim-germany.org/images/vacc_logo_white.png)
