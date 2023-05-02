@@ -13,3 +13,7 @@ All projects developed by VATSIM Germany should undergo thorough testing before 
 
 **Best Practices:** <br/>
 VATSIM Germany _encourages_ the use of industry-standard best practices for development, testing, and deployment. This includes the use of version control, code reviews, and automated testing. These practices help ensure the quality and reliability of the project, as well as ease collaboration among developers. Of course these best practices aren't feasible for some projects and are thus only considered a "nice-to-have". 
+
+***
+
+[Creating a new project](https://github.com/vatger/.github/wiki/Creating-New-Project)
