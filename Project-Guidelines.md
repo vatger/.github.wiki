@@ -16,4 +16,5 @@ VATSIM Germany _encourages_ the use of industry-standard best practices for deve
 
 ***
 
-[Creating a new project](https://github.com/vatger/.github/wiki/Creating-New-Project)
+**New Project:** <br/>
+If you wish to create a new project, you can now read the [creating a new project](https://github.com/vatger/.github/wiki/Creating-New-Project) page, which guides you through the steps to have a new repository created. 
