@@ -1,5 +1,7 @@
 If you are a developer who wishes to create a new project for VATSIM Germany, you **must** adhere to the following guidelines:
 
+***
+
 **README.md and CONTRIBUTING.md:** <br/>
 Every public repository created for VATSIM Germany must include both a README.md file and a CONTRIBUTING.md file. These files should be located in the root directory of the repository and should follow the templates provided by VATSIM Germany. The templates can be found here: https://github.com/vatger/.github/tree/main/templates. The README.md file should include a brief introduction to the project, instructions for installation and usage, and any other relevant information. The CONTRIBUTING.md file should include guidelines for how other developers can contribute to the project, including guidelines for code style, testing, and submitting pull requests.
 
