@@ -9,6 +9,6 @@ Every public repository created for VATSIM Germany must include both a README.md
 > The provided templates are only designed as a base. These can be **extended** at any time at the discretion of the project's developers, however must always include the provided basic elements. 
 
 **Creating the Repository:** <br/>
-Developers who wish to create a new repository for VATSIM Germany must contact an administrator of the organization via email (webmaster[at]vatger.de) or by contacting an administrator directly. This is to inform the administrators of the new project and to request that they create the repository on the organization's GitHub page. No approval is necessary, but it is recommended that developers consult with administrators if they have any questions or concerns.
+Developers who wish to create a new repository for VATSIM Germany must contact an administrator of the organization via email `git[at]vatger.de` or by contacting an administrator directly. This is to inform the administrators of the new project and to request that they create the repository on the organization's GitHub page. No approval is necessary, but it is recommended that developers consult with administrators if they have any questions or concerns.
 
 By adhering to these guidelines, developers can ensure that their project aligns with the goals and standards of the organization, and that it provides the best possible experience to users and other developers. 
