@@ -18,3 +18,6 @@ VATSIM Germany _encourages_ the use of industry-standard best practices for deve
 
 **New Project:** <br/>
 If you wish to create a new project, you can now read the [creating a new project](https://github.com/vatger/.github/wiki/Creating-New-Project) page, which guides you through the steps to have a new repository created. 
+
+> [!NOTE]  
+> I agree that when creating content within the VATGER Organisation, I grant [VATSIM Germany](https://vatsim-germany.org) a non-exclusive, transferable, sub-licensable and irrevocable right to use the content created by me, free of charge, unlimited in time, place and content. I guarantee that there are no third-party rights to the content I have created and that the rights of use granted do not infringe any third-party rights.
